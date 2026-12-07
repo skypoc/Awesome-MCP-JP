@@ -757,6 +757,7 @@ MCPサーバーのスイッチをオンにする
 | [mediar-ai/screenpipe](https://github.com/mediar-ai/screenpipe) | ローカル優先システムで、画面/音声をキャプチャし、タイムスタンプ付きインデックス、SQL/埋め込みストレージ、セマンティック検索、LLM履歴分析、イベントトリガーアクションを提供。NextJSプラグインエコシステムを通じて文脈認識AIエージェントを構築。 |
 | [mcp-server-jfx](https://github.com/quarkiverse/quarkus-mcp-servers/tree/main/jfx) | JavaFXキャンバス上に描画。                                             |
 | [Open Strategy Partners Marketing Tools](https://github.com/open-strategy-partners/osp_marketing_tools) | Open Strategy Partnersのマーケティングツールセット、ライティングスタイル、編集規範、製品マーケティングバリューチャートの作成を含む。 |
+| [Poptin MCP](https://github.com/Poptin-LTD/Poptin-MCP) | メールキャンペーンの下書き作成、配信対象のセグメント作成、既存のポップアップやフォームの効果分析ができる公式MCPサーバー。Streamable HTTPとOAuthに対応。 |
 | [pskill9/website-downloader](https://github.com/pskill9/website-downloader) | wgetを使用してウェブサイト全体をダウンロードするMCPサーバー。ウェブサイトの構造を保持し、リンクをローカル作業に変換。 |
 | [pyroprompts/any-chat-completions-mcp](https://github.com/pyroprompts/any-chat-completions-mcp) | 他の任意のOpenAI SDKと互換性のあるチャット完了APIチャット、Perplexity、Groq、xAIなど。   |
 | [zueai/mcp-manager](https://github.com/zueai/mcp-manager)    | Claude Desktop Appのインストールと管理のためのMCPサーバーのシンプルなWeb UI。         |
